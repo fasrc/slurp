@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# C build artifacts
+*.o
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+
+# Debug / logs
+debug.log
+*.log
+
+# OS
+.DS_Store
+
+# Symlinks
+latest
+
+# Environment
+.env
+.env.*
